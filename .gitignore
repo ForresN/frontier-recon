@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Recon run outputs (briefs + evidence stores) — never committed except fixtures
+out/
+runs/
+*.recon/
+
+# Keep committed test fixtures even though they look like run outputs
+!tests/fixtures/**
+
+# Local editor/agent settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
